@@ -3,3 +3,4 @@
 ---
 * [接口文档](https://github.com/TipCRM/TipCRM/wiki/%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)
 * [系统模块设计](https://github.com/TipCRM/TipCRM/wiki/%E7%B3%BB%E7%BB%9F%E6%A8%A1%E5%9D%97%E8%AE%BE%E8%AE%A1)
+* [部门管理设计](https://github.com/TipCRM/TipCRM/wiki/%E9%83%A8%E9%97%A8%E7%AE%A1%E7%90%86API)
